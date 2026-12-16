@@ -1,0 +1,26 @@
+# Cấu hình cá nhân và thông tin truy cập
+.env
+.env.*
+.openai/
+.vscode/
+.idea/
+*.pem
+*.key
+*.log
+node_modules/
+.DS_Store
+Thumbs.db
+~$*
+
+# Tệp làm việc, báo cáo và dữ liệu nội bộ
+*.xlsx
+*.xls
+*.xlsm
+*.csv
+*.doc
+*.docx
+*.pptx
+*.pdf
+!HUCE_Capital_Huong_dan_theo_menu.pdf
+*.zip
+*.tar
